@@ -1,0 +1,72 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# secrets and signing (never commit)
+.env
+.env.*
+!.env.example
+*.keystore
+credentials.json
+google-services.json
+GoogleService-Info.plist
+
+# Claude Code scratch worktrees
+.claude/worktrees/
+
+# Expo starter-template leftovers the app doesn't use (kept on disk, not in git)
+/scripts/reset-project.js
+/assets/expo.icon/
+/assets/images/expo-badge.png
+/assets/images/expo-badge-white.png
+/assets/images/react-logo*.png
+/assets/images/tutorial-web.png
+/assets/images/tabIcons/
+/src/components/external-link.tsx
+/src/components/hint-row.tsx
+/src/components/placeholder.tsx
+/src/components/ui/collapsible.tsx
+/src/components/web-badge.tsx
+
+# original Gemini logo PNG (3.5 MB); icons are generated from assets/flow-logo.svg
+/assets/flow-logo-source.png

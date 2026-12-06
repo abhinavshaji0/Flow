@@ -1,0 +1,3 @@
+jvm-tests/build/
+jvm-tests/.gradle/
+jvm-tests/.kotlin/

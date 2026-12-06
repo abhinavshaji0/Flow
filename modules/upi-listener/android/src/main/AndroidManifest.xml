@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <application>
+    <!-- No android:process: the listener must share the app's process for DraftQueue's lock. -->
+    <service
+      android:name="expo.modules.upilistener.UpiNotificationListener"
+      android:label="Flow UPI Auto-Draft"
+      android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+      android:exported="true">
+      <intent-filter>
+        <action android:name="android.service.notification.NotificationListenerService" />
+      </intent-filter>
+    </service>
+  </application>
+</manifest>
